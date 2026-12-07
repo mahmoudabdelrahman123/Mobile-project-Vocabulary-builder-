@@ -7,9 +7,8 @@ database, so the app works without an internet connection and needs no account.
 
 ## Team members
 
-1. Mahmoud Abozayda
-2. _(name to fill)_
-3. _(name to fill)_
+1. Mahmoud Abozayda (Leader)
+2. Karim Abd-el Nasser 
 
 ## What the app does
 
